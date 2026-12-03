@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.Mathematics;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
 public class Player : MonoBehaviour
@@ -123,12 +124,17 @@ public class Player : MonoBehaviour
             if (stepLeft)
             {
                 Instantiate(leftFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+
                 stepLeft = false;
+
             }
             else
             {
-                Instantiate(rightFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+
+                GameObject newFootprint = Instantiate(rightFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+        
                 stepLeft = true;
+
             }
             leavefootprint = 0;
         }

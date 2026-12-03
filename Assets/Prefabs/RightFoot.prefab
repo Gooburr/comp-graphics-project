@@ -74,4 +74,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Footprint
   fadeSpeed: 0.5
-  footPrint: {fileID: 2100000, guid: 3d2abf3b443ece34b9944c1a2ee4eb86, type: 2}
+  projector: {fileID: 4713118715586032253}

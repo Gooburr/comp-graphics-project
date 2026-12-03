@@ -1,21 +1,24 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class Footprint : MonoBehaviour
 {
-    private float currentFade = 0;
+    private float currentFade = 1;
     public float fadeSpeed;
-    public Material footPrint;
+
+    public DecalProjector projector;
 
 
     private void Update()
     {
-        currentFade += Time.deltaTime*fadeSpeed;
-        footPrint.SetFloat("_Fade", currentFade);
+        currentFade -= Time.deltaTime*fadeSpeed;
 
-        if(currentFade >= 1)
+        projector.fadeFactor = currentFade;
+
+        if( currentFade >= 1)
         {
             Destroy(gameObject);
-        }
+        }        
     }
 
 }
