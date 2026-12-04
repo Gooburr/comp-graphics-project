@@ -10,6 +10,7 @@ Controls:
 - 3 toggle ambient
 - 4 toggle rim light
 - 5 toggle toon shader
+- 6 Toggle Island Texture
 
 *Note all shaders toggled by number keys are on my default and only effect player model
 
