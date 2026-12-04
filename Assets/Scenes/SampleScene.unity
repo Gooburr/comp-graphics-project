@@ -3603,6 +3603,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1119559162}
     - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
+      propertyPath: IslandMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 8929d4eadb4ecb04d86f94b45b2c21b5, type: 2}
+    - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
       propertyPath: maxHealth
       value: 20
       objectReference: {fileID: 0}
