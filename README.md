@@ -84,7 +84,8 @@ This was probably my simplest visual effect. I just made a shader graph that tak
 
 
 
-Zehra Suleman
+# Zehra Suleman
+
 My first shader made was the sand cloud shader, built off of a hologram shader graph, because you can still technically see through a sand cloud, just not very well.
 <img width="1267" height="717" alt="Screenshot 2026-12-04 132900" src="https://github.com/user-attachments/assets/1f6528c9-a124-43a6-a10a-2c0704cd3fc2" />
 To properly add a more sand-like effect, Gale and I went into a Discord call to discuss what to add on top of the usual graph, & he suggested adding an extra node to help out with technical particles via a voronoi node. After some modifying of the numbers here & there, along with making an extra sand color node, the shader was complete. Not entirely accurate to sand, but it worked.
