@@ -23,7 +23,7 @@ Controls:
 
 # Jacob Coleman
 
-__ Shader #1 - Multitexture shader (used for island) __
+Shader #1 - Multitexture shader (used for island)
 
 <img width="937" height="825" alt="image" src="https://github.com/user-attachments/assets/e0f7c28f-5c4e-47bf-b290-a3a3919b1439" />
 
@@ -37,7 +37,7 @@ The top section samples the splat map in order to seperate the RGBA and then add
 
 The bottom section is more of the same but this time insted it's the normal map. I also made the call down here to recombine with addition instead of multiplication. This felt like it made more sense for the normal map as it close simulated height overlapping I think.
 
-Shader #2 - Trail
+Shader #2 - Trail (used on seagulls)
 
 <img width="1405" height="916" alt="image" src="https://github.com/user-attachments/assets/0b9e668d-f77d-4c1b-bc49-b987b87d117c" />
 
