@@ -5,14 +5,14 @@ This is a simple game where you run from seagulls andtry to pick up coconuts. If
 
 Controls:
 - WASD movement
-- 1 toggle diffuse
-- 2 toggle specular
-- 3 toggle ambient
-- 4 toggle rim light
-- 5 toggle toon shader
+- 1 toggle diffuse (player)
+- 2 toggle specular (player) 
+- 3 toggle ambient (player)
+- 4 toggle rim light (player)
+- 5 toggle toon shader (player)
 - 6 Toggle Island Texture
 
-*Note all shaders toggled by number keys are on my default and only effect player model
+*Note all shaders toggled by number keys are on my default 
 
 # Burr Anderson
 ![water shader in shader graph](image-2.png)
