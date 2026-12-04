@@ -91,3 +91,6 @@ https://docs.google.com/document/d/1WpICWOhZylKiqK6zDBZAsAWr7lVRbFpCSJHpwwjpjZU/
 
 project progression video
 https://youtu.be/bhNrprUjXzY
+
+final video presentation
+https://youtu.be/o0Vi4dSJJKE 
