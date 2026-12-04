@@ -14,11 +14,27 @@ Controls:
 *Note all shaders toggled by number keys are on my default and only effect player model
 
 # Burr Anderson
-![water shader in shader graph](image-2.png)
-- water shader, uses a cubemap with an image of the sky alongside sine waves and noise to appear as moving water
-![fire shader in shader graph](image-3.png)
-- fire shader, uses a sine wave to "wiggle" the fire, alongside emissions and alpha to make it emit light and translucent. 
+
+water shader
+![water shader graph](image-4.png)
+- uses a cubemap with a 3d texture of the sky
+- sine waves and noise as a vertex shader impacting the Z-axis to appear as moving water
+- two different colours (cyan and blue) lerped along sine/noise to give water more texture
+NEW:
+- reflection probe to give reflection off of surface of water
+- scrolling caustics texture
+
+fire shader
+![fire shader graph](image-5.png)
+- uses a sine wave to "wiggle" the fire, alongside emissions and alpha to make it emit light and translucent. 
 - The colors also use a sine wave to vary along the height of the fire.
+
+damage vignette shader
+![vignette in color grading shader graph](image-6.png)
+- adds a red vignette based on the distance from the center of the screen
+- only appears when player is damaged due to lerp with "Vignette" float
+
+
 
 # Jacob Coleman
 My shaders in order of when I made the,
