@@ -23,7 +23,7 @@ Controls:
 
 # Jacob Coleman
 
-** Shader #1 - Multitexture shader (used for island) **
+__ Shader #1 - Multitexture shader (used for island) __
 
 <img width="937" height="825" alt="image" src="https://github.com/user-attachments/assets/e0f7c28f-5c4e-47bf-b290-a3a3919b1439" />
 
