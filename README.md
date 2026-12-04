@@ -58,7 +58,11 @@ I also remade the vertex shader that I used for the seagull wings in order to ha
 Finally, the last things that ties it all together is using a trail renderer so Unity could hande making the trail track to the seagulls.
 
 
+Shader #3 - Footprints
 
+<img width="1452" height="680" alt="image" src="https://github.com/user-attachments/assets/654502e0-43c2-48a6-8890-b4584ae1aec5" />
+
+This was probably my simplest visual effect. I just made a shader graph that take in a normal map and a texture and there is also a boolean that flips the UVs so that it's possible to alternate left and right steps without needing extra textures. This effect works by spawing a decal after the player has moved for 30 frames and it will alternate left and right. The decal will also fade over time until it disappers.
 
 
 
