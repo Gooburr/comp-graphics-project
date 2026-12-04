@@ -3603,6 +3603,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1119559162}
     - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
+      propertyPath: IslandMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 8929d4eadb4ecb04d86f94b45b2c21b5, type: 2}
+    - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
       propertyPath: maxHealth
       value: 20
       objectReference: {fileID: 0}
@@ -3622,6 +3626,10 @@ PrefabInstance:
       propertyPath: rightFootPrint
       value: 
       objectReference: {fileID: 668151866649480565, guid: 65bf691976c48ef43a7d1591c71391cd, type: 3}
+    - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
+      propertyPath: PickUpParticles
+      value: 
+      objectReference: {fileID: 2959736076876974999, guid: 2309be7052d46e8419f8da09a73f7398, type: 3}
     - target: {fileID: 2360253107053653451, guid: e86771939e8091748bc908e09e442f5b, type: 3}
       propertyPath: playAgainButton
       value: 

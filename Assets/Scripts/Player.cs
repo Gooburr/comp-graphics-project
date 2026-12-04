@@ -1,7 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Mathematics;
+using UnityEditor;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
 public class Player : MonoBehaviour
@@ -27,6 +29,8 @@ public class Player : MonoBehaviour
     private bool stepLeft = true;
     public RawImage[] HP_UI;
     private int leavefootprint;
+    public Material IslandMat;
+    public GameObject PickUpParticles;
     // Start is called before the first frame update
     void Start()
     {
@@ -35,6 +39,7 @@ public class Player : MonoBehaviour
         ColorGrading.SetFloat("_Grayscale",0f);
         ColorGrading.SetFloat("_Sunset",0f);
         ColorGrading.SetFloat("_PixelationToggle",0f);
+        IslandMat.SetFloat("_TextureToggle",1f);
         health = maxHealth;
     }
 
@@ -59,6 +64,16 @@ public class Player : MonoBehaviour
         {
             moveDir.x = -1;
             CreateFootPrint();
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha6))
+        {
+            if (IslandMat.GetFloat("_TextureToggle") == 0f){
+                IslandMat.SetFloat("_TextureToggle",1f);
+            } else
+            {
+                IslandMat.SetFloat("_TextureToggle",0f);
+            }
+
         }
         vignetteAmount -= Time.deltaTime * vignetteDrainSpeed;
         if(vignetteAmount < 0) vignetteAmount = 0;
@@ -99,6 +114,8 @@ public class Player : MonoBehaviour
     {
         if (other.transform.CompareTag("Coconut"))
         {
+            GameObject particles = Instantiate(PickUpParticles, transform.position , Quaternion.Euler(-90f, 0f, 0f));
+            Destroy(particles,2);
 
             coconuts++;
             CoconutCounter.text = ""+coconuts;
@@ -123,12 +140,17 @@ public class Player : MonoBehaviour
             if (stepLeft)
             {
                 Instantiate(leftFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+
                 stepLeft = false;
+
             }
             else
             {
-                Instantiate(rightFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+
+                GameObject newFootprint = Instantiate(rightFootPrint, transform.position - (transform.up/3), Quaternion.Euler(90f, 0f, 0f));
+        
                 stepLeft = true;
+
             }
             leavefootprint = 0;
         }
