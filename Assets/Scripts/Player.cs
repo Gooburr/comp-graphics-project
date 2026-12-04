@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Mathematics;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
@@ -29,6 +30,7 @@ public class Player : MonoBehaviour
     public RawImage[] HP_UI;
     private int leavefootprint;
     public Material IslandMat;
+    public GameObject PickUpParticles;
     // Start is called before the first frame update
     void Start()
     {
@@ -112,6 +114,8 @@ public class Player : MonoBehaviour
     {
         if (other.transform.CompareTag("Coconut"))
         {
+            GameObject particles = Instantiate(PickUpParticles, transform.position , Quaternion.Euler(-90f, 0f, 0f));
+            Destroy(particles,2);
 
             coconuts++;
             CoconutCounter.text = ""+coconuts;
