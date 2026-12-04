@@ -28,6 +28,7 @@ public class Player : MonoBehaviour
     private bool stepLeft = true;
     public RawImage[] HP_UI;
     private int leavefootprint;
+    public Material IslandMat;
     // Start is called before the first frame update
     void Start()
     {
@@ -36,6 +37,7 @@ public class Player : MonoBehaviour
         ColorGrading.SetFloat("_Grayscale",0f);
         ColorGrading.SetFloat("_Sunset",0f);
         ColorGrading.SetFloat("_PixelationToggle",0f);
+        IslandMat.SetFloat("_TextureToggle",1f);
         health = maxHealth;
     }
 
@@ -60,6 +62,16 @@ public class Player : MonoBehaviour
         {
             moveDir.x = -1;
             CreateFootPrint();
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha6))
+        {
+            if (IslandMat.GetFloat("_TextureToggle") == 0f){
+                IslandMat.SetFloat("_TextureToggle",1f);
+            } else
+            {
+                IslandMat.SetFloat("_TextureToggle",0f);
+            }
+
         }
         vignetteAmount -= Time.deltaTime * vignetteDrainSpeed;
         if(vignetteAmount < 0) vignetteAmount = 0;
