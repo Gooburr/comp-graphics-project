@@ -85,6 +85,18 @@ This was probably my simplest visual effect. I just made a shader graph that tak
 
 
 Zehra Suleman
+My first shader made was the sand cloud shader, built off of a hologram shader graph, because you can still technically see through a sand cloud, just not very well.
+<img width="1267" height="717" alt="Screenshot 2026-12-04 132900" src="https://github.com/user-attachments/assets/1f6528c9-a124-43a6-a10a-2c0704cd3fc2" />
+To properly add a more sand-like effect, Gale and I went into a Discord call to discuss what to add on top of the usual graph, & he suggested adding an extra node to help out with technical particles via a voronoi node. After some modifying of the numbers here & there, along with making an extra sand color node, the shader was complete. Not entirely accurate to sand, but it worked.
+
+My second shader was based off of a classic scrolling texture, & it was meant to be a skybox as well.
+<img width="1412" height="639" alt="Screenshot 2026-12-04 133437" src="https://github.com/user-attachments/assets/f3e7ebbb-c1e0-42b4-94b6-8b11072dc332" />
+The sky I drew myself in Procreate, & the rest of it was honestly easy to do just fine. The only struggle of this was the fact it wasn't working properly on the sky because the texture shape was a cube instead of being properly 2D, so after that little change, things were good to go, & it looks beautiful, even if you can't see it with the final game.
+
+My final shader was a particle system shader. I had the most trouble with this one because I was trying to use the wrong graph at first, which was a too simplistic ambient graph. Eventually, I discovered a video to help me out with the proper graph. https://youtu.be/JZDlCuIpq9I?si=wSezGq6lpMAEJDiI
+<img width="1444" height="549" alt="Screenshot 2026-12-04 133926" src="https://github.com/user-attachments/assets/19ed9a01-04f4-4000-ac7a-e2c3b32e7e55" />
+I drew the particle itself in Procreate again, trying to go for a tropical feel with the colors, & it worked out really well. Implementing the drawing itself wasn't too bad, but in the case of the numbers, they were going to mess up the drawing, so I modified them so they wouldn't do that, & the system itself works just fine.
+
 
 Initial Preposal:
 https://docs.google.com/document/d/1WpICWOhZylKiqK6zDBZAsAWr7lVRbFpCSJHpwwjpjZU/edit?tab=t.0
